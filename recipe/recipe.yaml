@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.16.0"
+  version: "0.17.0"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/v/vmex/vmex-${{ version }}.tar.gz
-  sha256: 3a87502b9ea7399d2517ba96d5526bd0898b6639e6fdef15bc346711100bcf75
+  sha256: ff19e75340577f7f2cd44a799aaf4ba518ced5c4d607a8ac1d2ea95f8c231a19
 
 build:
   number: 0
@@ -37,7 +37,7 @@ requirements:
     - h5py
     - matplotlib-base
     - booz-xform-jax >=0.5.2
-    - solvax >=0.37.0
+    - solvax >=0.39.0
     - packaging
     - filelock
 
