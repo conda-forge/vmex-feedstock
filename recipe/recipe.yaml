@@ -36,8 +36,10 @@ requirements:
     - netcdf4
     - h5py
     - matplotlib-base
-    - booz-xform-jax >=0.5.2
-    - solvax >=0.39.0
+    - booz-xform-jax >=0.7.0
+    - solvax >=0.42.0
+    - essos >=0.25.0
+    - virtual-casing-jax >=0.0.21
     - packaging
     - filelock
 
