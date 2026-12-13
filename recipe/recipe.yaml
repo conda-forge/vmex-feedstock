@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.17.0"
+  version: "0.18.1"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/v/vmex/vmex-${{ version }}.tar.gz
-  sha256: ff19e75340577f7f2cd44a799aaf4ba518ced5c4d607a8ac1d2ea95f8c231a19
+  sha256: 961fe4ec43e1e0d087e5766851a7d4a20e94372c682ce702480554365637e5e2
 
 build:
   number: 0
